@@ -4,7 +4,22 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Albert Einstein 6 · Herzliya Pituach — Ashkenazi Real Estate</title>
-<meta name="description" content="A 450 sqm villa residence over two floors in the LifePark complex, second row to the Herzliya Pituach seafront. Presented by Ashkenazi Real Estate." />
+<meta name="description" content="A 450 sqm villa residence over two private floors in the LifePark complex, second row to the Herzliya Pituach seafront. Presented by Ashkenazi Real Estate." />
+
+<!-- Open Graph / social share -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Ashkenazi Real Estate" />
+<meta property="og:title" content="Albert Einstein 6 · Herzliya Pituach" />
+<meta property="og:description" content="A 450 sqm villa residence, second row to the sea in the LifePark gated community. Six ensuite suites, private garden, resort amenities. $7,730,000." />
+<meta property="og:image" content="https://ariash-12.github.io/einstein6-cinematic/assets/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://ariash-12.github.io/einstein6-cinematic/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Albert Einstein 6 · Herzliya Pituach" />
+<meta name="twitter:description" content="A 450 sqm villa residence, second row to the sea. Presented by Ashkenazi Real Estate." />
+<meta name="twitter:image" content="https://ariash-12.github.io/einstein6-cinematic/assets/og-cover.jpg" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Heebo:wght@200;300;400;500;700&display=swap" rel="stylesheet" />
@@ -215,7 +230,10 @@
 <!-- HERO -->
 <header class="hero" id="hero">
   <div class="bg">
-    <video src="assets/tour-film.mp4" poster="assets/aerial-sea.jpg" autoplay muted loop playsinline></video>
+    <video poster="assets/aerial-sea.jpg" autoplay muted loop playsinline preload="auto">
+      <source src="assets/tour-mobile.mp4" type="video/mp4" media="(max-width:820px)" />
+      <source src="assets/tour-desktop.mp4" type="video/mp4" />
+    </video>
   </div>
   <div class="inner">
     <img class="hero-crest" src="assets/logo-wordmark.png" alt="Ashkenazi Real Estate" />
@@ -264,10 +282,10 @@
   <div class="panel">
     <div class="kicker">The Residence</div>
     <h2 class="serif">A classic villa, quietly grand</h2>
-    <p class="lede">A ground floor villa apartment with a fully functioning lower level, wrapped by roughly 300 sqm of private garden. Marble and parquet floors, Jerusalem stone columns, and a smart home framework run throughout.</p>
+    <p class="lede">A ground floor villa apartment with a fully functioning lower level, wrapped by roughly 443 sqm of private grounds. Marble and parquet floors, Jerusalem stone columns, and a smart home framework run throughout.</p>
     <ul class="flist">
       <li>Five ensuite bedrooms on the upper floor, a sixth suite below</li>
-      <li>Kosher chef's kitchen plus a concealed hidden Pesach kitchen</li>
+      <li>Kosher chef's kitchen plus a concealed second Pesach kitchen</li>
       <li>Formal dining, open living, library and private cinema room</li>
       <li>A garden sukkah with electric shades and a prepared roof</li>
     </ul>
@@ -280,7 +298,7 @@
   <div class="bcap">
     <h3 class="serif">Jerusalem stone, wrapped in green</h3>
     <hr class="hair" />
-    <p>Approx. 300 sqm of private garden</p>
+    <p>Approx. 443 sqm of private grounds</p>
   </div>
 </section>
 
@@ -306,14 +324,22 @@
     <div class="kicker reveal">Gallery</div>
     <h2 class="serif reveal" style="margin-bottom:40px">Inside the home</h2>
     <div class="gcols reveal">
-      <figure><img src="assets/aerial-sea.jpg" alt="Aerial view of the promenade to the sea" loading="lazy"/></figure>
-      <figure><img src="assets/living-sea.jpg" alt="Living room with sea light" loading="lazy"/></figure>
+      <figure><img src="assets/living-sea.jpg" alt="Living room bathed in sea light" loading="lazy"/></figure>
       <figure><img src="assets/kitchen.jpg" alt="Kosher chef's kitchen" loading="lazy"/></figure>
-      <figure><img src="assets/terrace-sea.jpg" alt="Terrace toward the sea" loading="lazy"/></figure>
-      <figure><img src="assets/dining.jpg" alt="Formal dining" loading="lazy"/></figure>
+      <figure><img src="assets/master-suite.jpg" alt="Master suite" loading="lazy"/></figure>
       <figure><img src="assets/facade.jpg" alt="Jerusalem stone facade and garden" loading="lazy"/></figure>
+      <figure><img src="assets/dining.jpg" alt="Formal dining room" loading="lazy"/></figure>
+      <figure><img src="assets/stair.jpg" alt="Floating glass staircase" loading="lazy"/></figure>
+      <figure><img src="assets/terrace-sea.jpg" alt="Terrace toward the sea" loading="lazy"/></figure>
+      <figure><img src="assets/living-01.jpg" alt="Open living space" loading="lazy"/></figure>
+      <figure><img src="assets/garden-bloom.jpg" alt="Private garden in bloom" loading="lazy"/></figure>
+      <figure><img src="assets/bedroom.jpg" alt="Ensuite bedroom" loading="lazy"/></figure>
+      <figure><img src="assets/hero-pool.jpg" alt="Indoor heated pool" loading="lazy"/></figure>
+      <figure><img src="assets/light-room.jpg" alt="Light-filled room" loading="lazy"/></figure>
+      <figure><img src="assets/view-sea.jpg" alt="Sea view from the residence" loading="lazy"/></figure>
       <figure><img src="assets/spa.jpg" alt="Spa and sauna" loading="lazy"/></figure>
-      <figure><img src="assets/garden-bloom.jpg" alt="Mediterranean garden in bloom" loading="lazy"/></figure>
+      <figure><img src="assets/living-02.jpg" alt="Living area detail" loading="lazy"/></figure>
+      <figure><img src="assets/aerial-sea.jpg" alt="Aerial view of the promenade to the sea" loading="lazy"/></figure>
     </div>
   </div>
 </section>
@@ -323,8 +349,8 @@
   <div class="wrap loc-grid">
     <div class="reveal">
       <div class="kicker">The Address</div>
-      <h2 class="serif">Herzliya Pituach, second row to the sea</h2>
-      <p class="lede">Israel's most sought after coastal enclave, home to embassies, the marina and the country's finest seafront dining, all within a few minutes of the front door.</p>
+      <h2 class="serif">Herzliya Pituach, moments from the shore</h2>
+      <p class="lede">Set in the second row of Israel's most sought after coastal enclave, a short stroll brings you to the sea, the marina, the embassies and the country's finest seafront dining.</p>
     </div>
     <div class="pins reveal">
       <div class="pin"><span>Mediterranean beach</span><span>2 min walk</span></div>
@@ -342,7 +368,10 @@
     <div class="kicker">The Film</div>
     <h2 class="serif">A one minute walk through the home</h2>
     <div class="film-frame">
-      <video src="assets/tour-film.mp4" poster="assets/film-poster.jpg" controls playsinline preload="metadata"></video>
+      <video poster="assets/film-poster.jpg" controls playsinline preload="none">
+        <source src="assets/tour-mobile.mp4" type="video/mp4" media="(max-width:820px)" />
+        <source src="assets/tour-desktop.mp4" type="video/mp4" />
+      </video>
     </div>
   </div>
 </section>
